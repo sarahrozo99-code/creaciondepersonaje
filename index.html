@@ -1,0 +1,122 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Proceso de Creación de Multimedia</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="style.css" rel="stylesheet">
+  </head>
+  <body>    
+    <div class="container-fluid px-0 vh-100 d-flex flex-column">
+        <div class="row g-0 flex-fill d-flex align-items-stretch">
+            <div class="col 2"></div>
+            <nav class="col-12 col-md-2 sidebar-left mb-4 mb-md-0 d-flex flex-column">
+                <header class="d-flex align-items-center justify-content-center" style="height: auto; padding: 1rem 0.5rem; font-size: 0.9rem; text-align: center;">
+                    <h1 class="mb-0" style="font-size: 1rem;">Proceso de Creación de Multimedia</h1>
+                </header>
+                <ul style="flex-grow: 1; display: flex; flex-direction: column; justify-content: flex-start;">
+                    <li>
+                        <a type="button" href="#5personajes" class="btn">5 personajes</a>
+                    </li>
+                    <li>
+                       <a type="button" href="#formulario" class="btn">formulario</a>
+                    </li>
+                    <li>
+                        <a type="button" href="#conceptografico" class="btn">concepto gráfico</a>
+                    </li>
+                    <li>
+                        <a type="button" href="#idea" class="btn">idea</a>
+                    </li>
+                    <li>
+                       <a type="button" href="#sketch" class="btn">sketch</a>
+                    </li>
+                    <li>
+                        <a type="button" href="#wireframes" class="btn">wireframes</a>
+                    </li>
+                    <li>
+                        <a type="button" href="#prototipos" class="btn">prototipos</a>
+                    </li>
+                </ul>
+            </nav>
+            <section class="col-12 col-md-8 pdf-viewer d-flex flex-column align-items-center justify-content-center">
+               <div class="pdf-frame-wrapper formulario-card" id="5personajes">
+                 <label class="form-label" for="pdf-5personajes">5 referentes</label>
+                 <iframe src="pdfs/5 REFERENTES PERSONAJES (1).pdf" frameborder="0" id="pdf-5personajes" title="PDF de 5 referentes"></iframe>
+               </div>
+               <div class="pdf-frame-wrapper formulario-card" id="formulario">
+                 <label class="form-label" for="pdf-formulario">Formulario</label>
+                 <iframe src="pdfs/CREACIÓN DE PERSONAJES.pdf" frameborder="0" id="pdf-formulario" title="PDF del formulario"></iframe>
+               </div>
+               <div class="pdf-frame-wrapper formulario-card" id="conceptografico">
+                 <label class="form-label" for="pdf-conceptografico">Concepto gráfico</label>
+                 <iframe src="pdfs/CONCEPTO GRAFICO.pdf" frameborder="0" id="pdf-conceptografico" title="PDF de concepto gráfico"></iframe>
+               </div>
+               <div class="pdf-frame-wrapper formulario-card" id="idea">
+                 <label class="form-label" for="pdf-idea">Idea</label>
+                 <iframe src="pdfs/idea.pdf" frameborder="0" id="pdf-idea" title="PDF de idea"></iframe>
+               </div>
+               <div class="pdf-frame-wrapper formulario-card" id="sketch">
+                 <label class="form-label" for="pdf-sketch">Sketch</label>
+                 <iframe src="pdfs/sketch.pdf" frameborder="0" id="pdf-sketch" title="PDF de sketch"></iframe>
+               </div>
+               <div class="pdf-frame-wrapper formulario-card" id="wireframes">
+                 <label class="form-label" for="pdf-wireframes">Wireframes</label>
+                 <iframe src="pdfs/wireframe.pdf" frameborder="0" id="pdf-wireframes" title="PDF de wireframes"></iframe>
+               </div>
+               <div class="pdf-frame-wrapper formulario-card" id="prototipos">
+                 <label class="form-label" for="pdf-prototipos">Prototipos</label>
+                 <iframe src="pdfs/prototipo.pdf" frameborder="0" id="pdf-prototipos" title="PDF de prototipos"></iframe>
+               </div>
+            </section>
+            <div class="col 4"></div>
+            <aside class="col-12 col-md-2 sidebar-right d-flex flex-column">
+                <ul>
+                    <li>
+                        <h3>Exploración Visual</h3>
+                    </li>
+                    <li>
+                        <h3>Recolección de información</h3>
+                    </li>
+                    <li>
+                        <h3>Planteamiento de la idea</h3>
+                    </li>
+                    <li>
+                        <h3>Concepto gráfico Creativo</h3>
+                    </li>
+                    <li>
+                        <h3>Producto Final</h3>
+                    </li>
+                    <li>
+                        <h3>Fase de Pre-Producción</h3>
+                    </li>
+                    <li>
+                        <h3>Fase de Producción</h3>
+                    </li>
+                    <li>
+                        <h3>Fase de Post-Producción</h3>
+                    </li>
+                    <li>
+                        <h3>Fase de Prototipado</h3>
+                    </li>
+                    <li>
+                        <h3>Proyecto Terminado</h3>
+                    </li>
+                </ul>
+            </aside>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script>
+      // Manejar estado activo de botones
+      document.querySelectorAll('nav.sidebar-left .btn').forEach(btn => {
+        btn.addEventListener('click', function(e) {
+          // Remover clase active de todos los botones
+          document.querySelectorAll('nav.sidebar-left .btn').forEach(b => b.classList.remove('active'));
+          // Agregar clase active al botón clicado
+          this.classList.add('active');
+        });
+      });
+    </script>
+  </body>
+</html>

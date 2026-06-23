@@ -1,0 +1,267 @@
+﻿* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+@font-face {
+    font-family: 'Zenitha';
+    src: url('font/ZenithaClassic_PERSONAL_USE_ONLY.otf') format('opentype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Creato Display';
+    src: url('font/CreatoDisplay-Light.otf') format('opentype');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+html,
+body {
+    min-height: 100%;
+    height: 100%;
+}
+
+body {
+    font-family: 'Creato Display', Arial, sans-serif;
+    background: #0b1f3a;
+    color: #efe6d8;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'Zenitha', serif;
+}
+
+header {
+    background-color: #1f4e5f;
+    padding: 1rem 0.5rem;
+    color: #efe6d8;
+    margin-bottom: 0;
+    width: 100%;
+    border-bottom: 1px solid rgba(0,0,0,0.1);
+}
+
+header h1 {
+    font-size: 1rem;
+    margin: 0;
+    font-family: 'Zenitha', serif;
+}
+
+/* Botones: texto y hover con color pedido */
+.btn {
+    color: #efe6d8 !important;
+    background-color: transparent !important;
+    border-color: #3fa7a3 !important;
+    border-width: 2px !important;
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    height: auto !important;
+    padding: 0 !important;
+    min-width: 0 !important;
+}
+
+.btn:hover,
+.btn:focus {
+    background-color: #efe6d8 !important;
+    color: #0b1f3a !important;
+    border-color: #3fa7a3 !important;
+}
+
+
+nav.sidebar-left {
+    background-color: #1f4e5f;
+    border: none;
+    border-radius: .5rem;
+    padding: 1rem;
+    box-shadow: none;
+    min-height: 100vh;
+    align-self: stretch;
+    color: #efe6d8;
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 16.666%;
+    height: 100vh;
+    overflow-y: auto;
+    z-index: 10;
+}
+
+aside.sidebar-right {
+    background-color: #1f4e5f;
+    border: none;
+    border-radius: .5rem;
+    padding: 1rem;
+    box-shadow: none;
+    min-height: 100vh;
+    align-self: stretch;
+    color: #efe6d8;
+    position: fixed;
+    right: 0;
+    top: 0;
+    width: 16.666%;
+    height: 100vh;
+    overflow-y: auto;
+    z-index: 10;
+}
+
+nav.sidebar-left ul,
+aside.sidebar-right ul {
+    list-style: none;
+}
+
+nav.sidebar-left li + li,
+aside.sidebar-right li + li {
+    margin-top: .75rem;
+}
+
+nav.sidebar-left ul {
+    width: 100%;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    align-items: center;
+    justify-content: flex-start;
+    flex-grow: 1;
+}
+
+nav.sidebar-left li {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+nav.sidebar-left a {
+    color: inherit;
+}
+
+/* Botones sin borde/color por defecto */
+nav.sidebar-left .btn {
+    width: 160px !important;
+    min-width: 160px !important;
+    max-width: 160px !important;
+    height: 40px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 8px 12px !important;
+    border: none !important;
+    background-color: transparent !important;
+    color: #efe6d8 !important;
+    font-family: 'Creato Display', Arial, sans-serif !important;
+    font-size: 0.9rem !important;
+    border-radius: 0 !important;
+    transition: all 0.2s ease;
+}
+
+nav.sidebar-left .btn:hover {
+    border: 2px solid #3fa7a3 !important;
+    background-color: #3fa7a3 !important;
+    color: #0b1f3a !important;
+    border-radius: 8px !important;
+}
+
+nav.sidebar-left .btn.active {
+    border: 2px solid #3fa7a3 !important;
+    background-color: #3fa7a3 !important;
+    color: #0b1f3a !important;
+    border-radius: 8px !important;
+}
+
+aside.sidebar-right ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.pdf-viewer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+    padding: 1rem;
+    min-height: 100%;
+    margin-left: 16.666%;
+    margin-right: 16.666%;
+    width: 66.666%;
+}
+
+.pdf-frame-wrapper {
+    width: 100%;
+    max-width: 100%;
+    flex: 1 1 auto;
+    min-height: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.pdf-frame-wrapper iframe {
+    width: 80%;
+    max-width: 720px;
+    aspect-ratio: 1 / 1;
+    height: auto;
+    min-height: 280px;
+    border: 2px solid #3fa7a3;
+    border-radius: 1.5rem;
+}
+
+.pdf-frame-wrapper.formulario-card {
+    flex-direction: column;
+    align-items: center;
+    gap: .75rem;
+}
+
+.form-label {
+    font-family: 'Zenitha', serif;
+    font-size: 1.05rem;
+    color: #efe6d8;
+}
+
+aside.sidebar-right h3 {
+    font-size: 1rem;
+    margin-bottom: .75rem;
+    text-align: center;
+    color: inherit;
+}
+
+@media (max-width: 991px) {
+    nav.sidebar-left,
+    aside.sidebar-right {
+        width: 100%;
+        position: static;
+    }
+    .pdf-viewer {
+        padding: 0;
+        margin-left: 0;
+        margin-right: 0;
+    }
+}
+
+@media (min-width: 992px) {
+    nav.sidebar-left {
+        flex: 0 0 16.666%;
+        max-width: 16.666%;
+    }
+    .pdf-viewer {
+        flex: 0 0 66.666%;
+        max-width: 66.666%;
+        margin-left: 0;
+        margin-right: 0;
+    }
+    aside.sidebar-right {
+        flex: 0 0 16.666%;
+        max-width: 16.666%;
+    }
+}
